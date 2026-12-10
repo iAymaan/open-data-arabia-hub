@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "retrievedAt": "2026-12-10T10:23:16.883Z",
+  "countries": {
+    "DZA": [
+      "الجزائر",
+      "Algeria"
+    ],
+    "BHR": [
+      "البحرين",
+      "Bahrain"
+    ],
+    "COM": [
+      "جزر القمر",
+      "Comoros"
+    ],
+    "DJI": [
+      "جيبوتي",
+      "Djibouti"
+    ],
+    "EGY": [
+      "مصر",
+      "Egypt"
+    ],
+    "IRQ": [
+      "العراق",
+      "Iraq"
+    ],
+    "JOR": [
+      "الأردن",
+      "Jordan"
+    ],
+    "KWT": [
+      "الكويت",
+      "Kuwait"
+    ],
+    "LBN": [
+      "لبنان",
+      "Lebanon"
+    ],
+    "LBY": [
+      "ليبيا",
+      "Libya"
+    ],
+    "MRT": [
+      "موريتانيا",
+      "Mauritania"
+    ],
+    "MAR": [
+      "المغرب",
+      "Morocco"
+    ],
+    "OMN": [
+      "عُمان",
+      "Oman"
+    ],
+    "PSE": [
+      "فلسطين",
+      "Palestine"
+    ],
+    "QAT": [
+      "قطر",
+      "Qatar"
+    ],
+    "SAU": [
+      "السعودية",
+      "Saudi Arabia"
+    ],
+    "SOM": [
+      "الصومال",
+      "Somalia"
+    ],
+    "SDN": [
+      "السودان",
+      "Sudan"
+    ],
+    "SYR": [
+      "سوريا",
+      "Syria"
+    ],
+    "TUN": [
+      "تونس",
+      "Tunisia"
+    ],
+    "ARE": [
+      "الإمارات",
+      "United Arab Emirates"
+    ],
+    "YEM": [
+      "اليمن",
+      "Yemen"
+    ]
+  },
+  "datasets": [
+    {
+      "id": "population",
+      "code": "SP.POP.TOTL",
+      "unit": "people",
+      "ar": "إجمالي السكان",
+      "en": "Total population",
+      "descriptionAr": "عدد السكان المقيمين وفق تقديرات البنك الدولي.",
+      "descriptionEn": "Resident population totals as reported by the World Bank.",
+      "origin": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "mirror": "https://raw.githubusercontent.com/datasets/population/main/data/population.csv",
+      "sourceSha256": "6d7c008acfdb28e920e268b10a15e64839d4308c3e24d767e84635e5a5e895f6",
+      "credit": "World Bank, World Development Indicators. Upstream terms and dataset attribution apply.",
+      "retrievedAt": "2026-12-10T10:23:16.883Z",
+      "count": 572,
+      "firstYear": 2000,
+      "lastYear": 2025,
+      "countryCount": 22,
+      "changes": {
+        "added": 0,
+        "revised": 0,
+        "removed": 0
+      }
+    },
+    {
+      "id": "gdp",
+      "code": "NY.GDP.MKTP.CD",
+      "unit": "USD",
+      "ar": "الناتج المحلي الإجمالي",
+      "en": "Gross domestic product",
+      "descriptionAr": "الناتج المحلي الإجمالي بالدولار الأمريكي الجاري، من غير ضبط للتضخم.",
+      "descriptionEn": "Gross domestic product in current US dollars, with no inflation adjustment.",
+      "origin": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "mirror": "https://raw.githubusercontent.com/datasets/gdp/main/data/gdp.csv",
+      "sourceSha256": "163b0b60d993566b2ab6266e527c0f66d9215660de457d1794c06d0e9fae1c61",
+      "credit": "World Bank, World Development Indicators. Upstream terms and dataset attribution apply.",
+      "retrievedAt": "2026-12-10T10:23:16.883Z",
+      "count": 560,
+      "firstYear": 2000,
+      "lastYear": 2025,
+      "countryCount": 22,
+      "changes": {
+        "added": 0,
+        "revised": 0,
+        "removed": 0
+      }
+    },
+    {
+      "id": "gdp-per-person",
+      "unit": "USD/person",
+      "ar": "الناتج المحلي للفرد",
+      "en": "GDP per capita",
+      "descriptionAr": "ناتج قسمة الناتج المحلي على السكان لنفس الدولة والسنة.",
+      "descriptionEn": "Derived by dividing GDP by population for the same country and year.",
+      "origin": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD",
+      "derivedFrom": [
+        "gdp",
+        "population"
+      ],
+      "credit": "World Bank, World Development Indicators. Upstream terms and dataset attribution apply.",
+      "retrievedAt": "2026-12-10T10:23:16.883Z",
+      "count": 560,
+      "firstYear": 2000,
+      "lastYear": 2025,
+      "countryCount": 22,
+      "changes": {
+        "added": 0,
+        "revised": 0,
+        "removed": 0
+      }
+    }
+  ]
+}
